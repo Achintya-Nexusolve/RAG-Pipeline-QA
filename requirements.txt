@@ -1,0 +1,6 @@
+PyPDF2
+sentence-transformers
+faiss-cpu
+numpy
+ollama
+qdrant-client
